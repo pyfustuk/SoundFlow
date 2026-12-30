@@ -1,0 +1,27 @@
+name: Відгук / Баг / Ідея (SoundFlow)
+description: Надіслати відгук, повідомити про помилку або запропонувати нову функцію
+title: "[Відгук] "
+labels: ["review"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Тип повідомлення
+      options:
+        - Відгук
+        - Баг / Помилка
+        - Ідея / Нова функція
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Повідомлення
+      description: Опишіть детально ваш відгук або проблему
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Модель телефону та версія SoundFlow
+      placeholder: "наприклад, Samsung A54 • v2.0.0"
